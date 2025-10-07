@@ -1,0 +1,10 @@
+@use "./reset.scss";
+@use "./variables.scss";
+@use "./colors.scss";
+//@use "./fonts.scss";
+
+html {
+  background: var(--background-beige);
+  color: var(--color-text-400);
+  font-family: "Nunito";
+}
